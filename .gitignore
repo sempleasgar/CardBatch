@@ -1,0 +1,7 @@
+*.psd
+*.psb
+*.pdf
+*.csv
+!staff-example.csv
+CardBatch-*/
+.DS_Store
